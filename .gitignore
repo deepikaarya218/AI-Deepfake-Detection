@@ -1,0 +1,12 @@
+dataset/
+uploads/
+.ipynb_checkpoints/
+results/
+notebooks/
+
+*.jpg
+*.jpeg
+*.png
+
+__pycache__/
+*.pyc

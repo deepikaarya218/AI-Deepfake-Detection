@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/result.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Prediction Result</h1>
+
+    <div class="card">
+
+        <div class="image-section">
+            <img src="{{ url_for('uploaded_file', filename=image) }}" alt="Uploaded Image">
+        </div>
+
+        <div class="result-section">
+
+            {% if result == "REAL" %}
+                <h2 class="real">REAL</h2>
+            {% else %}
+                <h2 class="fake">FAKE</h2>
+            {% endif %}
+
+            <h3>Confidence: {{ confidence }}%</h3>
+
+            <div class="progress">
+                {% if result == "REAL" %}
+                    <div class="bar real-bar" style="width: {{ confidence }}%;"></div>
+                {% else %}
+                    <div class="bar fake-bar" style="width: {{ confidence }}%;"></div>
+                {% endif %}
+            </div>
+
+            <div class="info-box">
+                <p><strong>Face Detection:</strong> {{ face_status }}</p>
+                <p><strong>Model Used:</strong> {{ model_used }}</p>
+            </div>
+
+            <a href="/upload">
+                <button>Scan Another Image</button>
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

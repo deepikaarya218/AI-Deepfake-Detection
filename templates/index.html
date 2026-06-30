@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deepfake Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="header">
+        <h2>DeepFake Detector</h2>
+        <nav>
+            <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#detector">Detector</a></li>
+            <li><a href="#caution">Cautions</a></li></ul>
+        </nav>
+    </div>
+
+    <div class="start" id="home">
+        <h1>DeepFake Detector</h1>
+        <span>Upload an image and analyze it to identify whether it may 
+            have been manipulated or generated using AI techniques.</span>
+
+        <div class="start-btn">
+            <button href="#detector" class="btn">Start Detection</button>
+            <button href="#" class="btn2">Learn More</button>
+        </div>
+    </div>
+
+    <!-- feature -->
+
+    <div class="feature">
+        <div class="item">
+            <h4>Fast Analysis</h4>
+            <span>Get results in seconds</span>
+        </div>
+        <div class="item">
+            <h4>Image Preview</h4>
+            <span>View and verify uploads</span>
+        </div>
+        <div class="item">
+            <h4>Confidence Score</h4>
+            <span>Detailed probability metrics</span>
+        </div>
+        <div class="item">
+            <h4>Detailed Results</h4>
+            <span>Comprehensive analysis report</span>
+        </div>
+    </div>
+
+    <!-- about -->
+
+    <div class="about" id="about">
+        <h2>Understanding Deepfakes</h2>
+        <span>Learn about the technology, risks, and importance of detection</span>
+
+        <div class="about-item">
+            <h4>What is Deepfake?</h4>
+            <span>Deepfake refers to images, videos, or audio that have been artificially manipulated to imitate real people or events using 
+                AI-based techniques. These synthetic media can be created with increasing sophistication.</span>
+        </div>
+
+        <div class="about-item">
+            <h4>Why Deepfakes Matter</h4>
+            <span>Deepfakes can contribute to misinformation, impersonation, scams, and privacy concerns. Detecting manipulated media helps 
+                users make informed decisions and protects against malicious use.</span>
+        </div>
+    </div>
+
+    <!-- caution -->
+     <div class="caution" id="caution">
+        <h2>Important Cautions</h2>
+        <span>Essential guidelines for safe deepfake detection and content verification</span>
+
+        <div class="caution-item">
+            <h4>Verify Before Testing</h4>
+            <span>Always cross-check suspicious media using reliable sources.</span>
+        </div>
+
+        <div class="caution-item">
+            <h4>Avoid Sharing Unverified Content</h4>
+            <span>Do not spread manipulated or misleading images.</span>
+        </div>
+
+        <div class="caution-item">
+            <h4>Protect Privacy</h4>
+            <span>Avoid uploading sensitive or personal images to unknown platforms.</span>
+        </div>
+
+        <div class="caution-item">
+            <h4>Detection Has Limitations</h4>
+            <span>No detection system is 100% accurate. Results should be indicators rather than definitive proof.</span>
+        </div>
+
+        <div class="caution-item">
+            <h4>Stay Alert Against Fraud</h4>
+            <span>Deepfakes may be used for identity theft, scams, and misinformation.</span>
+        </div>
+
+        <div class="caution-item">
+            <h4>Continuous Learning</h4>
+            <span>Stay informed about deepfake technologies and emerging threats.</span>
+        </div>
+    </div>
+
+    <!-- analyse -->
+
+    <div class="ana" id="detector">
+        <h3>Ready to Analyze?</h3>
+        <h4>Start detecting deepfakes and manipulated media today</h4>
+
+        <button class="detect" onclick="window.location.href='/upload'">Begin Detection Now</button>
+    </div>
+
+    <!-- footer -->
+
+    <div class="footer">
+        <div class="fot-item"><h4>DeepFake Detector</h4>
+        <span>Advanced AI-powered detection for manipulated media and deepfakes.</span></div>
+
+        <div class="fot-item"><h4>Quick Links</h4>
+        <nav>
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Detector</a></li>
+            <li><a href="">Cautions</a></li>
+        </nav></div>
+
+        <div class="fot-item">
+
+        </div>
+    </div>
+
+</body>
+</html>
